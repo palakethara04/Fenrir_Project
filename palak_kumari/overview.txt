@@ -1,0 +1,31 @@
+I am launching a small browser gaming brand called Spinly. I want a
+website where people open a page, press a spin wheel, and the wheel picks
+a game from a random genre for them. The idea is to push people out of
+their usual game choice and let them play something they would not
+normally pick. I want that one-tap discovery feel for Spinly.
+
+I need the front end only. There is no login, no payment, and no server
+work in this job. The site has 4 pages: a home page with the spin wheel
+and a grid of 24 game cards, a library page where I can filter games by
+6 genres, a game page where the game plays inside a stage, and a short
+about page.
+
+The look is dark with a pink and gold accent. The logo text says
+Spinly in pink. Heading text uses Poppins and body text uses Inter.
+The home grid shows 4 cards per row on a wide screen, 3 cards per row
+on a tablet, and 2 cards per row on a phone. Each card has a 16 by 9
+thumbnail, a title, and a genre label.
+
+For the games, I want 3 of them actually working: Sky Hopper,
+Cosmic Pop, and Maze Quest. The other 21 cards
+can open the game page with a short message that says the game is not
+available yet. I will use placeholder thumbnails that I provide.
+
+The site tracks a small diversity score using browser localStorage so
+visitors who try different genres see their percentage go up. There is
+no account. The number resets when local storage is cleared.
+
+At the end I want a zip of the code, a README inside it, and a live link
+on a free host like GitHub Pages or Netlify so I can open the site and
+show it to people. I have 1 revision round in this job for fixing
+layout, colors, fonts, or game wiring.

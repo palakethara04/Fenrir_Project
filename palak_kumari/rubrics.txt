@@ -1,0 +1,35 @@
+Spinly Online Gaming Website. Rubric.
+Each item is one check. Mark each item pass when it holds. Mark each item fail when it does not hold.
+
+1. The deliverable archive is named spinly_site.zip.
+2. An index.html file lives at the archive root as the home page.
+3. The library page lives next to it under the filename library.html.
+4. play.html is the filename for the game page at the archive root.
+5. An about.html file completes the four root-level pages.
+6. The README.md file states the live deployed URL.
+7. At 1280px viewport width the page header stands 64px tall.
+8. The header logo text says Spinly.
+9. Spinly logo text renders in the hex colour #FFA0CC.
+10. Page base background colour is #1A0F2E.
+11. Game card background colour is #2D1F44.
+12. Heading copy uses the Poppins font family.
+13. Body copy uses the Inter font family.
+14. On the home page the hero area is 320px tall at desktop width.
+15. Six category chips appear on the home page.
+16. The home page game grid carries exactly 24 game cards.
+17. At desktop width the home page game grid is laid out in 4 columns.
+18. The same grid collapses to 2 columns once the viewport shrinks to 375px.
+19. Every game card thumbnail keeps a 16:9 aspect ratio.
+20. The play page game stage runs 800px wide at desktop.
+21. The play page wires Sky Hopper through to its game over state.
+22. Cosmic Pop also reaches a game over state inside the play page.
+23. Maze Quest reaches a win state when the player clears the objective.
+24. Four related game cards sit below the game description on the play page.
+25. The home page spin wheel splits into 8 segments.
+26. localStorage uses the key gr_diversity_score for the diversity score value.
+27. The tier badge resolves to one of 5 named tiers.
+28. The spin history list on the home page surfaces the 10 most recent spins.
+29. At a 360px viewport the page produces no horizontal scrollbar.
+30. Every image element on the home page carries an alt attribute.
+31. Body copy against the base background passes a 4.5 to 1 contrast ratio.
+32. The footer copyright line says © 2026 Spinly.

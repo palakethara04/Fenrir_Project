@@ -1,0 +1,67 @@
+I am one person launching a browser gaming brand called Spinly. I want the front end of a website where visitors play casual HTML5 games in the browser. Below is what I want and what I do not need.
+
+What I want:
+
+ 1. A static front end built with HTML5, CSS3, and JavaScript at the ES6
+    level, with no back end and no database.
+ 2. Four pages at the archive root: index.html, library.html, play.html,
+    about.html.
+ 3. A dark palette built from 6 hex values only: base #1A0F2E, surface
+    #2D1F44, primary accent #FFA0CC, secondary accent #FFD66B, primary text
+    #F8F4FC, muted text #A89AB8.
+ 4. Poppins at weight 600 for headings, Inter at weight 400 for body text,
+    with a 16px body size.
+ 5. A header on all 4 pages that is 64px tall on desktop, shows the text logo
+    Spinly in #FFA0CC at 24px on the left, a 360px search box in the center
+    with the placeholder Search games, and 3 links on the right: Home,
+    Library, About.
+ 6. A home page with a 320px hero banner that has a featured area, one
+    description line, and a primary button that is 44px tall.
+ 7. A row of 6 category chips: Action, Puzzle, Arcade, Racing, Sports,
+    Adventure.
+ 8. A home game grid of 24 cards that shows 4 cards per row on a 1280px
+    screen, 3 cards per row on an 800px screen, 2 cards per row on a 375px
+    screen, with a 16px gap.
+ 9. Game cards that each have a 16 by 9 thumbnail, a 16px title, a 13px
+    category label in #A89AB8, a #2D1F44 background, a 12px corner radius, and
+    a 4px lift on hover.
+10. A library page wiring the same 24 cards into a filter view with the 6
+    categories and a search input.
+11. A game page with an 800px wide stage that is 600px tall on desktop, a game
+    title at 28px, a description, a Fullscreen button that is 40px tall, and a
+    related row of 4 cards.
+12. Three working games wired into the game page: Sky Hopper to a game over
+    state, Cosmic Pop to a game over state, Maze Quest to a win state.
+13. The other 21 cards open the game page with the message This game is not
+    available yet.
+14. No horizontal scrollbar at a 360px width, tap targets of at least 44px on
+    a phone, an alt attribute on every image, body text contrast of at least
+    4.5 to 1.
+15. A zip named spinly_site.zip with all code and assets, a README inside it
+    with run steps and the live link, and 1 live URL on a free host.
+16. One revision round for fixes to layout, palette, fonts, game wiring.
+17. A spin wheel on the home page with 8 segments labelled Action, Puzzle,
+    Arcade, Racing, Sports, Adventure, Strategy, Quiz, that animates for 1500
+    to 3000 milliseconds and eases out.
+18. A diversity score on the home page that reads (unique genres played
+    divided by 8) multiplied by 100, persisted to browser localStorage under
+    the key gr_diversity_score.
+19. A tier badge that names 1 of 5 tiers: Beginner Explorer, Curious,
+    Adventurous, Renaissance Player, Genre Master.
+20. A spin history list that shows the last 10 spins on the home page,
+    persisted to browser localStorage under the key gr_spin_history.
+21. A daily spin counter that increments by 1 each calendar day, persisted to
+    browser localStorage under the key gr_streak_count.
+
+Not needed:
+
+ 1. No visitor account, login, or sign up.
+ 2. No back end, database, or server side code.
+ 3. No payment, in app purchase, or checkout.
+ 4. No game build past the 3 named games.
+ 5. No native mobile app for any store.
+ 6. No multiplayer, network play, or leaderboard server.
+ 7. No content management system or admin panel.
+ 8. No ad script or tracking script.
+ 9. No page past the 4 named pages.
+10. No custom artwork. I provide the placeholder thumbnails.
